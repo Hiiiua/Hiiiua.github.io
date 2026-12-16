@@ -1,0 +1,157 @@
+:root {
+
+  /* Background */
+
+  --smoky-black: #BCD4DE;
+  --eerie-black-1: #E8F0F3;
+  --eerie-black-2: #F7FAFB;
+  --onyx: #DFEBEF;
+  --jet: #CBDDE3;
+
+  /* Typography */
+
+  --white-1: #203840;
+  --white-2: #263E47;
+  --light-gray: #425C65;
+  --light-gray-70: #526B75;
+
+  /* Accent colors */
+
+  --orange-yellow-crayola: #315D6B;
+  --vegas-gold: #386473;
+  --bittersweet-shimmer: #B45454;
+
+  /* Background gradients */
+
+  --bg-gradient-onyx: linear-gradient(
+    to bottom right,
+    #E8F0F3,
+    #D5E4E9
+  );
+
+  --bg-gradient-jet: linear-gradient(
+    to bottom right,
+    #F5F9FA,
+    #E8F0F3
+  );
+
+  --bg-gradient-yellow-1: linear-gradient(
+    to bottom right,
+    #A0B9BF,
+    #DCE9ED
+  );
+
+  --bg-gradient-yellow-2: linear-gradient(
+    to bottom right,
+    #BCD4DE,
+    #E8F0F3
+  );
+
+  /* Borders */
+
+  --border-gradient-onyx: linear-gradient(
+    to bottom right,
+    #B8CFD7,
+    #E2EDF0
+  );
+
+  /* Text gradient */
+
+  --text-gradient-yellow: linear-gradient(
+    to right,
+    #315D6B,
+    #477482
+  );
+
+  /* Shadows */
+
+  --shadow-1: 0 4px 12px rgba(49, 93, 107, 0.08);
+  --shadow-2: 0 8px 20px rgba(49, 93, 107, 0.10);
+  --shadow-3: 0 12px 30px rgba(49, 93, 107, 0.10);
+  --shadow-4: 0 16px 40px rgba(49, 93, 107, 0.10);
+  --shadow-5: 0 20px 60px rgba(49, 93, 107, 0.14);
+
+}
+
+
+/* Navigation bar */
+
+.navbar {
+  background: #A0B9BF;
+  border-color: #A0B9BF;
+}
+
+.navbar-link {
+  color: #263E47;
+}
+
+.navbar-link:hover,
+.navbar-link:focus {
+  color: #153C49;
+}
+
+.navbar-link.active {
+  color: #102F3A;
+  font-weight: 600;
+}
+
+
+/* Sidebar */
+
+.sidebar {
+  background: #F7FAFB;
+}
+
+.avatar-box {
+  background: #DFEBEF;
+}
+
+.info-content .title {
+  background: #DFEBEF;
+  color: #315D6B;
+}
+
+
+/* Scrollbar */
+
+body::-webkit-scrollbar-thumb {
+  background: #A0B9BF;
+}
+
+body::-webkit-scrollbar-thumb:hover {
+  background: #789CA8;
+}
+
+/* About 页面的小卡片 */
+.service-item::before {
+  background: #BCD4DE;
+}
+
+/* Testimonials 卡片 */
+.content-card::before {
+  background: #BCD4DE;
+}
+
+/* Blog 卡片 */
+.blog-post-item > a::before {
+  background: #BCD4DE;
+}
+
+/* 卡片边框 */
+.service-item,
+.content-card,
+.blog-post-item > a {
+  background: #A0B9BF;
+}
+
+.about-text a {
+  display: inline;
+  color: #315D6B;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.about-text a:hover {
+  color: #638B99;
+}
