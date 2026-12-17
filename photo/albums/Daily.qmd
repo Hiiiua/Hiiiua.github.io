@@ -8,7 +8,7 @@ title: "Daily"
 
 ::: {.photo-item}
 
-![](<../images/Daily/DSC_0006.jpg>){group="gallery"}
+![](<../watermarked/Daily/DSC_0006.jpg>){group="gallery"}
 
 **Holmes lake, Lincoln**
 
@@ -20,7 +20,7 @@ Cooold
 
 ::: {.photo-item}
 
-![](<../images/Daily/DSC_5392.jpg>){group="gallery"}
+![](<../watermarked/Daily/DSC_5392.jpg>){group="gallery"}
 
 
 :::

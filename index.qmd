@@ -1,35 +1,14 @@
+---
+title: "Photography"
+subtitle: "Moments worth remembering."
+---
 
-<!--  title: "Ideas" -->
-<!--  subtitle: "Can be useless but better not let them slip my mind" -->
-<!--  body-classes: homepage -->
+::: {.album-grid}
 
-<!--  listing: -->
-<!--    contents: -->
-<!--     - home/home_index.qmd -->
-<!--     - research/research_index.qmd -->
-<!--     - teaching/teaching_index.qmd -->
-<!--     - photo/photo_index.qmd -->
-<!--    type: grid -->
-<!--    grid-columns: 4 -->
-<!--    grid-item-align: center -->
-<!--    grid-item-border: false -->
-<!--    image-height: 250px -->
-<!--    fields: [image, title, description] -->
-<!--    sort: "order" -->
-<!--    categories: false -->
-<!--    sort-ui: false -->
-<!--    filter-ui: false -->
+[![](<watermarked/home/home.jpg>) **home** (1 photos)](<albums/home.qmd>){.album-card}
 
-<!--  page-layout: full -->
-<!--  title-block-banner: false -->
+[![](<watermarked/research/profile.jpg>) **research** (1 photos)](<albums/research.qmd>){.album-card}
 
+[![](<watermarked/teaching/profile.jpg>) **teaching** (1 photos)](<albums/teaching.qmd>){.album-card}
 
-
-<!-- <!-- contents: posts --> -->
-<!-- <!--    sort: "date desc" --> -->
-<!-- <!--    type: default --> -->
-<!-- <!--    categories: true --> -->
-<!-- <!--    # sort-ui: false --> -->
-<!-- <!--    # filter-ui: false --> -->
-<!-- <!--  page-layout: full --> -->
-<!-- <!--  title-block-banner: true --> -->
+:::

@@ -1,0 +1,16 @@
+---
+title: "teaching"
+---
+
+[← Back to Photography](../index.qmd)
+
+:::: {.photo-gallery}
+
+::: {.photo-item}
+
+![](<../watermarked/teaching/profile.jpg>){group="gallery"}
+
+
+:::
+
+::::

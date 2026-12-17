@@ -1,0 +1,16 @@
+---
+title: "home"
+---
+
+[← Back to Photography](../index.qmd)
+
+:::: {.photo-gallery}
+
+::: {.photo-item}
+
+![](<../watermarked/home/home.jpg>){group="gallery"}
+
+
+:::
+
+::::

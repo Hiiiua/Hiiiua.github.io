@@ -8,7 +8,7 @@ title: "Landscape"
 
 ::: {.photo-item}
 
-![](<../images/Landscape/DSC_8539.jpg>){group="gallery"}
+![](<../watermarked/Landscape/DSC_8539.jpg>){group="gallery"}
 
 I can't remember where it was.
 

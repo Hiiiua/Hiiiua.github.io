@@ -1,0 +1,16 @@
+---
+title: "research"
+---
+
+[← Back to Photography](../index.qmd)
+
+:::: {.photo-gallery}
+
+::: {.photo-item}
+
+![](<../watermarked/research/profile.jpg>){group="gallery"}
+
+
+:::
+
+::::

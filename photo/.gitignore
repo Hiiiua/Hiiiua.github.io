@@ -1,1 +1,7 @@
 /.quarto/
+/photography/images/**/*.jpg
+/photography/images/**/*.jpeg
+/photography/images/**/*.png
+/photography/images/**/*.webp
+/photography/images/**/*.JPG
+/photography/watermarked/

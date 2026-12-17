@@ -1,4 +1,55 @@
 # run "Rscript build.R"
+
+library(magick)
+
+add_watermark <- function(input, output,
+                          text = "© Your Name",
+                          gravity = "southeast",
+                          color = "rgba(255,255,255,0.55)",
+                          size = 0.022,
+                          font = "Arial",
+                          strokecolor = "rgba(255,255,255,0.35)"
+                          ) {
+
+  # Read original image
+  img <- image_read(input)[1]
+
+  # Correct image orientation
+  img <- image_orient(img)
+
+  # Resize without enlarging small images
+  img <- image_resize(img, "1800x1800>")
+
+  # Remove image metadata
+  img <- image_strip(img)
+
+  # Get image dimensions
+  info <- image_info(img)
+
+  # Automatically adjust font size and margin
+  font_size <- max(12, round(info$width * size))
+  margin <- round(info$width * 0.025)
+
+  # Add watermark
+  img <- image_annotate(
+    img,
+    text = text,
+    gravity = gravity,
+    location = sprintf("+%d+%d", margin, margin),
+    size = font_size,
+    color = color,
+    font = font,
+    strokecolor=strokecolor
+  )
+
+  # Save processed image
+  image_write(
+    img,
+    path = output,
+    quality = 85
+  )
+}
+
 # Find all album folders
 folders <- list.dirs(
   "images",
@@ -37,6 +88,36 @@ for (folder in folders) {
   photos <- sort(photos)
 
   if (length(photos) == 0) next
+  # Create watermarked album folder
+output_folder <- file.path(
+  "watermarked",
+  album_name
+)
+
+dir.create(
+  output_folder,
+  recursive = TRUE,
+  showWarnings = FALSE
+)
+
+# Generate watermarked images
+for (photo in photos) {
+
+  output_file <- file.path(
+    output_folder,
+    basename(photo)
+  )
+
+  add_watermark(
+    input = photo,
+    output = output_file,
+    text = "© M.H. | Photography",
+    color = "rgba(130, 171, 190, 0.55)",
+    gravity = "south",
+    size = 0.022,
+    font="Allura"
+  )
+}
 
   # Select cover image
   cover <- photos[
@@ -55,7 +136,7 @@ for (folder in folders) {
     homepage,
     sprintf(
       '[![](<%s>) **%s** (%d photos)](<albums/%s>){.album-card}',
-      cover[1],
+      file.path(output_folder, basename(cover[1])),
       album_name,
       length(photos),
       album_file
@@ -93,9 +174,9 @@ for (folder in folders) {
     "::: {.photo-item}",
     "",
     sprintf(
-      '![](<../%s>){group="gallery"}',
-      photo
-    ),
+        '![](<../%s>){group="gallery"}',
+        file.path(output_folder, basename(photo))
+      ),
     "",
     caption,
     "",
