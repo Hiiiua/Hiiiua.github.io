@@ -205,7 +205,110 @@ function openTabFromHash() {
       link.click();
     }
   });
+  const category = new URLSearchParams(window.location.search)
+  .get("category");
+
+if (category) {
+  document.querySelectorAll("[data-filter-btn]").forEach(btn => {
+    if (btn.textContent.trim().toLowerCase() === category.toLowerCase()) {
+      btn.click();
+    }
+  });
+}
 }
 
 window.addEventListener("load", openTabFromHash);
 window.addEventListener("hashchange", openTabFromHash);
+
+
+// Automatic blog cards and keyword search
+
+const blogList = document.getElementById("blog-list");
+const blogSearch = document.getElementById("blog-search");
+
+function renderBlog(query = "") {
+
+  if (!blogList) return;
+
+  blogList.replaceChildren();
+
+  const terms = query.toLowerCase().trim().split(/\s+/);
+
+  const posts = (window.blogPosts || []).filter(post => {
+
+    const content = [
+      post.title,
+      post.description,
+      ...post.categories
+    ].join(" ").toLowerCase();
+
+    return terms.every(term => content.includes(term));
+  });
+
+  posts.forEach(post => {
+
+    const item = document.createElement("li");
+    item.className = "blog-post-item";
+
+    const link = document.createElement("a");
+    link.href = post.url;
+
+    if (post.image) {
+      const figure = document.createElement("figure");
+      figure.className = "blog-banner-box";
+
+      const img = document.createElement("img");
+      img.src = post.image;
+      img.alt = post.title;
+      img.loading = "lazy";
+
+      figure.append(img);
+      link.append(figure);
+    }
+
+    const content = document.createElement("div");
+    content.className = "blog-content";
+
+    const meta = document.createElement("div");
+    meta.className = "blog-meta";
+
+    const date = document.createElement("time");
+    date.dateTime = post.date;
+    date.textContent = post.date;
+
+    meta.append(date);
+
+    const title = document.createElement("h3");
+    title.className = "h3 blog-item-title";
+    title.textContent = post.title;
+
+    const description = document.createElement("p");
+    description.className = "blog-text";
+    description.textContent = post.description;
+
+    const tags = document.createElement("div");
+    tags.className = "blog-tags";
+
+    post.categories.forEach(category => {
+      const tag = document.createElement("span");
+      tag.className = "blog-tag";
+      tag.textContent = category;
+      tags.append(tag);
+    });
+
+    content.append(meta, title, description, tags);
+    link.append(content);
+    item.append(link);
+    blogList.append(item);
+
+  });
+
+  document.getElementById("blog-empty").hidden =
+    posts.length > 0;
+}
+
+blogSearch?.addEventListener("input", function () {
+  renderBlog(this.value);
+});
+
+renderBlog();

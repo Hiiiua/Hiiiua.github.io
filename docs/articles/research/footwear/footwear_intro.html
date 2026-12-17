@@ -3173,8 +3173,6 @@ border-radius: 14px;
 </header>
 
 
-<p>&lt;- quarto render xxx.qmd/ -&gt;</p>
-<p><a href="../../docs/index.html#research">← Back to Research</a></p>
 <section id="introduction" class="level2">
 <h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
 </section>
@@ -3602,6 +3600,45 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 });
 </script>
 </div> <!-- /content -->
+<script>
+const path = window.location.pathname.toLowerCase();
+const root = window.location.pathname.split("/articles/")[0];
+let href;
+let label;
+
+if (path.includes("/research/footwear/")) {
+  href = root + "/index.html?category=footwear#research";
+  label = "← Back to Footwear";
+} else if (path.includes("/research/singlecell/")) {
+  href = root + "/index.html?category=singlecell#research";
+  label = "← Back to Single Cell";
+} else if (path.includes("/research/consulting/")) {
+  href = root + "/index.html?category=consulting#research";
+  label = "← Back to Consulting";
+} else if (path.includes("/teaching/stat151")) {
+  href = root + "/index.html?category=stat%20151#teaching";
+  label = "← Back to STAT 151";
+} else if (path.includes("/teaching/stat218")) {
+  href = root + "/index.html?category=stat%20218#teaching";
+  label = "← Back to STAT 218";
+} else if (path.includes("/teaching/stat218")) {
+  href = root + "/index.html?category=stat%20218#teaching";
+  label = "← Back to STAT 151";
+}
+else if (path.includes("/articles/blog/")) {
+  href = root + "/index.html#blog";
+  label = "← Back to Blog";
+}
+
+if (href) {
+  const button = document.createElement("a");
+  button.href = href;
+  button.textContent = label;
+  button.className = "btn btn-outline-secondary";
+  button.style.marginBottom = "20px";
+  document.querySelector("main")?.prepend(button);
+}
+</script>
 
 
 

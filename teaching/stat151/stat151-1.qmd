@@ -2,6 +2,4 @@
 title: "Teaching notes?"
 ---
 
-[← Back to Research](../../index.html#research)
-
 ## Teaching

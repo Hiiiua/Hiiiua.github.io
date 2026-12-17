@@ -2,8 +2,6 @@
 title: "Forensic Footwear Analysis"
 ---
 
-<- quarto render xxx.qmd/ ->
-
-[← Back to Research](../../docs/index.html#research)
 
 ## Introduction
+

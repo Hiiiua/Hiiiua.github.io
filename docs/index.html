@@ -1462,8 +1462,22 @@
         <header>
           <h2 class="h2 article-title">Blog</h2>
         </header>
+        
 
-        <section class="blog-posts">
+            <section class="blog-posts">
+
+              <input
+                type="search"
+                id="blog-search"
+                placeholder="Search articles or keywords..."
+              >
+
+              <ul class="blog-posts-list" id="blog-list"></ul>
+
+              <p id="blog-empty" hidden>No matching articles.</p>
+
+            </section>
+        <!-- <section class="blog-posts">
 
           <ul class="blog-posts-list">
 
@@ -1637,7 +1651,7 @@
 
           </ul>
 
-        </section>
+        </section> -->
 
       </article>
 
@@ -1700,11 +1714,13 @@
   <!--
     - custom js link
   -->
-  <script src="./assets/js/script.js"></script>
-
+    <script src="./assets/js/blog-data.js"></script>
+    <script src="./assets/js/script.js"></script>
+ 
   <!--
     - ionicon link
   -->
+
   <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
   <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
 

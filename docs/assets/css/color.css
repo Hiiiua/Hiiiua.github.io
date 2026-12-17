@@ -244,3 +244,40 @@ a.navbar-link:hover,
 a.navbar-link:focus {
     color: #153C49;
 }
+
+#blog-search {
+  width: 100%;
+  padding: 12px 18px;
+  margin-bottom: 25px;
+  border: 1px solid #BCD4DE;
+  border-radius: 12px;
+  background: transparent;
+  color: #263E47;
+  font-size: 15px;
+}
+
+#blog-search:focus {
+  outline: none;
+  border-color: #263E47;
+}
+
+.blog-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 15px;
+}
+
+.blog-tag {
+  background-color: #E5EFF3;
+  color: #263E47;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+#blog-empty {
+  color: #263E47;
+  text-align: center;
+  padding: 30px;
+}

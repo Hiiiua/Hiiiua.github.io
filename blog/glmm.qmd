@@ -1,0 +1,8 @@
+---
+title: "Understanding GLMM"
+date: 2026-12-16
+description: "An introduction to generalized linear mixed models."
+categories: [Statistics, R, GLMM, Mixed Models]
+image: ../images/research/profile.jpg
+---
+

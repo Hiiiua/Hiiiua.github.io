@@ -5,6 +5,22 @@ project:
     - research/**/*.qmd
     - teaching/**/*.qmd
     - teaching/*.qmd
+    - blog/*.qmd
+  post-render:
+    - Rscript build_blog.R
+    - Rscript -e "setwd('photo'); source('build.R')"
+
+website:
+  title: "Research"
+  navbar:
+    left:
+      - text: "Home"
+        icon: house
+        href: "../index.html"
+
+      - text: "Back to Research"
+        icon: arrow-left
+        href: "../index.html#research"
 
 format:
   html:
@@ -14,6 +30,47 @@ format:
     toc-location: right
     code-fold: true
     embed-resources: true
+    include-after-body:
+      text: |
+        <script>
+        const path = window.location.pathname.toLowerCase();
+        const root = window.location.pathname.split("/articles/")[0];
+        let href;
+        let label;
+
+        if (path.includes("/research/footwear/")) {
+          href = root + "/index.html?category=footwear#research";
+          label = "← Back to Footwear";
+        } else if (path.includes("/research/singlecell/")) {
+          href = root + "/index.html?category=singlecell#research";
+          label = "← Back to Single Cell";
+        } else if (path.includes("/research/consulting/")) {
+          href = root + "/index.html?category=consulting#research";
+          label = "← Back to Consulting";
+        } else if (path.includes("/teaching/stat151")) {
+          href = root + "/index.html?category=stat%20151#teaching";
+          label = "← Back to STAT 151";
+        } else if (path.includes("/teaching/stat218")) {
+          href = root + "/index.html?category=stat%20218#teaching";
+          label = "← Back to STAT 218";
+        } else if (path.includes("/teaching/stat218")) {
+          href = root + "/index.html?category=stat%20218#teaching";
+          label = "← Back to STAT 151";
+        }
+        else if (path.includes("/articles/blog/")) {
+          href = root + "/index.html#blog";
+          label = "← Back to Blog";
+        }
+
+        if (href) {
+          const button = document.createElement("a");
+          button.href = href;
+          button.textContent = label;
+          button.className = "btn btn-outline-secondary";
+          button.style.marginBottom = "20px";
+          document.querySelector("main")?.prepend(button);
+        }
+        </script>
 
 execute:
   warning: false
