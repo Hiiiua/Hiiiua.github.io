@@ -1,1 +1,61 @@
-/* css styles */
+/* Homepage card layout, text->picture*/
+
+/*.homepage .quarto-grid-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.homepage .quarto-grid-item .card-body {
+    order: -1;
+    flex-grow: 0;
+}
+
+.homepage .quarto-grid-item .card-img-top {
+    margin-bottom: 0;
+} */
+
+/* Card title */
+
+.homepage .listing-title {
+    font-size: 1.5rem;
+    font-weight: 500;
+    text-align: center;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.homepage .card-body {
+    padding: 20px;
+}
+
+
+/* Hover effect */
+
+.homepage .quarto-grid-item {
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.homepage .quarto-grid-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+
+
+/* listing card size */
+/*.homepage .quarto-listing {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.homepage .quarto-listing {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.homepage .quarto-listing .grid {
+    column-gap: 100px;
+    row-gap: 30px;
+} */

@@ -159,3 +159,34 @@ for (let i = 0; i < navigationLinks.length; i++) {
 
   });
 }
+
+
+document.querySelectorAll(".service-item[data-target]").forEach(card => {
+
+  card.addEventListener("click", function () {
+
+    const target = this.dataset.target;
+    const filter = this.dataset.filter;
+
+    // 跳转到对应 Tab
+    const navButton = [...document.querySelectorAll("[data-nav-link]")]
+      .find(btn => btn.textContent.trim().toLowerCase() === target);
+
+    navButton?.click();
+
+    // 筛选对应 Category
+    if (filter) {
+
+      const page = document.querySelector(
+        `[data-page="${target}"]`
+      );
+
+      const filterButton = [...(page?.querySelectorAll("[data-filter-btn]") ?? [])]
+        .find(btn => btn.textContent.trim().toLowerCase() === filter);
+
+      filterButton?.click();
+    }
+
+  });
+
+});

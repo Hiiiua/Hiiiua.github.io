@@ -1,0 +1,6 @@
+---
+title: "Home"
+description: "Home here..."
+image: ../images/home/home.jpg
+order: 2
+---

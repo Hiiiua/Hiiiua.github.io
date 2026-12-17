@@ -155,3 +155,61 @@ body::-webkit-scrollbar-thumb:hover {
 .about-text a:hover {
   color: #638B99;
 }
+
+.service-item[data-target] {
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.service-item[data-target]:hover {
+  transform: translateY(-8px) scale(1.03);
+  background: #E2F0F5;
+  border-color: #638B99;
+  box-shadow: 0 15px 35px rgba(49, 93, 107, 0.35);
+}
+
+.service-item[data-target]:hover::before {
+  background: #E2F0F5;
+}
+
+/* 图标放大 */
+.service-icon-box img {
+  transition: transform 0.3s ease;
+}
+
+.service-item[data-target]:hover .service-icon-box img {
+  transform: scale(1.2);
+}
+
+/* 标题变色 */
+.service-item[data-target]:hover .service-item-title {
+  color: #18617A;
+}
+
+/* 点击时的按压效果 */
+.service-item[data-target]:active {
+  transform: translateY(-2px) scale(0.98);
+  transition-duration: 0.1s;
+}
+
+.service-item[data-target] {
+  position: relative;
+}
+
+.service-item[data-target]::after {
+  content: "↗";
+  position: absolute;
+  top: 14px;
+  right: 22px;
+  font-size: 24px;
+  color: #315D6B;
+  opacity: 0;
+  transform: translate(-6px, 6px);
+  transition: all 0.3s ease;
+}
+
+.service-item[data-target]:hover::after {
+  opacity: 1;
+  transform: translate(0, 0);
+}
