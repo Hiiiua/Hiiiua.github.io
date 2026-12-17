@@ -112,7 +112,7 @@ for (photo in photos) {
     input = photo,
     output = output_file,
     text = "© M.H. | Photography",
-    color = "rgba(130, 171, 190, 0.55)",
+    color = "rgb(208, 226, 231)",
     gravity = "south",
     size = 0.022,
     font="Allura"

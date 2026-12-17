@@ -8,13 +8,8 @@ title: "Daily"
 
 ::: {.photo-item}
 
-![](<../watermarked/Daily/DSC_0006.jpg>){group="gallery"}
+![](<../watermarked/Daily/cokePetal.jpg>){group="gallery"}
 
-**Holmes lake, Lincoln**
-
-*Oct 2026*
-
-Cooold
 
 :::
 
@@ -22,6 +17,45 @@ Cooold
 
 ![](<../watermarked/Daily/DSC_5392.jpg>){group="gallery"}
 
+
+:::
+
+::: {.photo-item}
+
+![](<../watermarked/Daily/DSC_5802.jpg>){group="gallery"}
+
+This stadium is being torn down.
+
+:::
+
+::: {.photo-item}
+
+![](<../watermarked/Daily/DSC_6947.jpg>){group="gallery"}
+
+**Beijing**
+
+*Jan 2025*
+
+❤️
+
+:::
+
+::: {.photo-item}
+
+![](<../watermarked/Daily/greenHouse.jpg>){group="gallery"}
+
+
+:::
+
+::: {.photo-item}
+
+![](<../watermarked/Daily/lotus.jpg>){group="gallery"}
+
+**Holmes lake, Lincoln**
+
+*Oct 2026*
+
+Cooold
 
 :::
 

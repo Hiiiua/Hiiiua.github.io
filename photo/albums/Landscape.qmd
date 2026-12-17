@@ -8,9 +8,30 @@ title: "Landscape"
 
 ::: {.photo-item}
 
+![](<../watermarked/Landscape/DSC_8208.jpg>){group="gallery"}
+
+
+:::
+
+::: {.photo-item}
+
+![](<../watermarked/Landscape/DSC_8288.jpg>){group="gallery"}
+
+
+:::
+
+::: {.photo-item}
+
 ![](<../watermarked/Landscape/DSC_8539.jpg>){group="gallery"}
 
 I can't remember where it was.
+
+:::
+
+::: {.photo-item}
+
+![](<../watermarked/Landscape/DSC_8588.jpg>){group="gallery"}
+
 
 :::
 
