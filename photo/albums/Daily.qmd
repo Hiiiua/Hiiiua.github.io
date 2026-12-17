@@ -1,0 +1,28 @@
+---
+title: "Daily"
+---
+
+[← Back to Photography](../index.qmd)
+
+:::: {.photo-gallery}
+
+::: {.photo-item}
+
+![](<../images/Daily/DSC_0006.jpg>){group="gallery"}
+
+**Holmes lake, Lincoln**
+
+*Oct 2026*
+
+Cooold
+
+:::
+
+::: {.photo-item}
+
+![](<../images/Daily/DSC_5392.jpg>){group="gallery"}
+
+
+:::
+
+::::

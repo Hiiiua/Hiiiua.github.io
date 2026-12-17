@@ -1,0 +1,14 @@
+---
+title: "Photography"
+subtitle: "Moments worth remembering."
+---
+
+::: {.album-grid}
+
+[![](<images/Birds/DSC_0054.jpg>) **Birds** (1 photos)](<albums/Birds.qmd>){.album-card}
+
+[![](<images/Daily/DSC_0006.jpg>) **Daily** (2 photos)](<albums/Daily.qmd>){.album-card}
+
+[![](<images/Landscape/DSC_8539.jpg>) **Landscape** (1 photos)](<albums/Landscape.qmd>){.album-card}
+
+:::

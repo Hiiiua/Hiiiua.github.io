@@ -190,3 +190,22 @@ document.querySelectorAll(".service-item[data-target]").forEach(card => {
   });
 
 });
+
+// Open a specific tab from URL
+
+function openTabFromHash() {
+  const target = window.location.hash.slice(1).toLowerCase();
+
+  if (!target) return;
+
+  const links = document.querySelectorAll("[data-nav-link]");
+
+  links.forEach(link => {
+    if (link.textContent.trim().toLowerCase() === target) {
+      link.click();
+    }
+  });
+}
+
+window.addEventListener("load", openTabFromHash);
+window.addEventListener("hashchange", openTabFromHash);

@@ -1,0 +1,26 @@
+project:
+  type: website
+  output-dir: ../docs/photo
+  render:
+    - index.qmd
+    - albums/*.qmd
+
+website:
+  title: "Photography"
+  search: false
+  navbar:
+    left:
+      - text: "Home"
+        icon: house
+        href: https://hiiiua.github.io/
+      - text: "Albums"
+        icon: images
+        href: index.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    lightbox: true
+    page-layout: full

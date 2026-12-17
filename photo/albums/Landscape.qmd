@@ -1,0 +1,16 @@
+---
+title: "Landscape"
+---
+
+[← Back to Photography](../index.qmd)
+
+:::: {.photo-gallery}
+
+::: {.photo-item}
+
+![](<../images/Landscape/DSC_8539.jpg>){group="gallery"}
+
+
+:::
+
+::::

@@ -3,7 +3,7 @@ project:
   output-dir: docs/articles
   render:
     - research/**/*.qmd
-    - teaching/*.qmd
+    - teaching/**/*.qmd
     - teaching/*.qmd
 
 format:
@@ -18,3 +18,5 @@ format:
 execute:
   warning: false
   message: false
+  freeze: auto
+

@@ -1,0 +1,16 @@
+---
+title: "Birds"
+---
+
+[← Back to Photography](../index.qmd)
+
+:::: {.photo-gallery}
+
+::: {.photo-item}
+
+![](<../images/Birds/DSC_0054.jpg>){group="gallery"}
+
+
+:::
+
+::::

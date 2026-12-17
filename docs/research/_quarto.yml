@@ -1,0 +1,21 @@
+project:
+  type: website
+  output-dir: ../docs/research
+
+website:
+  title: "Research"
+  navbar:
+    left:
+      - text: "Home"
+        icon: house
+        href: https://hiiiua.github.io/
+
+      - text: "Back to Research"
+        icon: arrow-left
+        href: "https://hiiiua.github.io/#research"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    lightbox: true
