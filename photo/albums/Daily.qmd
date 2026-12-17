@@ -8,15 +8,9 @@ title: "Daily"
 
 ::: {.photo-item}
 
-![](<../watermarked/Daily/cokePetal.jpg>){group="gallery"}
-
-
-:::
-
-::: {.photo-item}
-
 ![](<../watermarked/Daily/DSC_5392.jpg>){group="gallery"}
 
+I grew the lilies these petals came from. Proud.
 
 :::
 
@@ -32,11 +26,7 @@ This stadium is being torn down.
 
 ![](<../watermarked/Daily/DSC_6947.jpg>){group="gallery"}
 
-**Beijing**
-
-*Jan 2025*
-
-❤️
+Home ❤️
 
 :::
 
@@ -51,11 +41,7 @@ This stadium is being torn down.
 
 ![](<../watermarked/Daily/lotus.jpg>){group="gallery"}
 
-**Holmes lake, Lincoln**
-
-*Oct 2026*
-
-Cooold
+Holmes lake, Lincoln. It was so cooooold!
 
 :::
 

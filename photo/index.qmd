@@ -5,7 +5,7 @@ subtitle: "Moments worth remembering."
 
 ::: {.album-grid}
 
-[![](<watermarked/Daily/cokePetal.jpg>) **Daily** (6 photos)](<albums/Daily.qmd>){.album-card}
+[![](<watermarked/Daily/DSC_5392.jpg>) **Daily** (5 photos)](<albums/Daily.qmd>){.album-card}
 
 [![](<watermarked/Landscape/DSC_8208.jpg>) **Landscape** (4 photos)](<albums/Landscape.qmd>){.album-card}
 
