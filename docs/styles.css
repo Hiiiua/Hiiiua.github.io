@@ -59,3 +59,24 @@
     column-gap: 100px;
     row-gap: 30px;
 } */
+
+
+
+.research-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.research-list .project-item > a {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 24px;
+  align-content: center;
+
+  min-height: 150px;
+  background: var(--eerie-black-2);
+  border-radius: 14px;
+  overflow: hidden;
+}

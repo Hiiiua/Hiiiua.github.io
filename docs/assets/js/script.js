@@ -312,3 +312,78 @@ blogSearch?.addEventListener("input", function () {
 });
 
 renderBlog();
+
+// Article viewer
+const articleViewer = document.getElementById("article-viewer");
+const articleFrame = document.getElementById("article-frame");
+const articleBack = document.getElementById("article-back");
+const articleExternal = document.getElementById("article-external");
+
+document.querySelectorAll("a[data-article]").forEach(link => {
+
+  link.addEventListener("click", function (event) {
+
+    // Preserve Ctrl/Cmd + click
+    if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+
+    event.preventDefault();
+
+    const url = this.href;
+
+    const page = this.closest("article");
+    const pageName = page?.querySelector(".article-title")?.textContent.trim();
+
+    articleBack.textContent = pageName
+      ? `← Back to ${pageName}`
+      : "← Back";
+
+    articleFrame.src = url;
+    articleExternal.href = url;
+
+    articleViewer.showModal();
+    document.body.classList.add("article-open");
+
+  });
+
+});
+
+// Back button
+articleBack.addEventListener("click", function () {
+  articleViewer.close();
+});
+
+// Close viewer and release resources
+articleViewer.addEventListener("close", function () {
+  articleFrame.src = "about:blank";
+  document.body.classList.remove("article-open");
+});
+
+
+// Search project titles
+
+document.querySelectorAll(".project-search").forEach(search => {
+
+  const page = search.closest("article");
+
+  const cards = page.querySelectorAll(".project-item");
+
+  search.addEventListener("input", function () {
+
+    const keyword = this.value.trim().toLowerCase();
+
+    cards.forEach(card => {
+
+      const title = card
+        .querySelector(".project-title")
+        ?.textContent.toLowerCase() || "";
+
+      card.classList.toggle(
+        "search-hidden",
+        !title.includes(keyword)
+      );
+
+    });
+
+  });
+
+});

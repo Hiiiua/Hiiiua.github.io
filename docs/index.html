@@ -12,7 +12,7 @@
   <!--
     - favicon
   -->
-  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="./assets/images/logo.png" type="image/x-icon">
 
   <!--
     - custom css link
@@ -27,6 +27,28 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
+
+<!-- Article viewer -->
+<dialog id="article-viewer">
+
+  <div class="article-toolbar">
+    <button id="article-back" type="button">
+      ← Back
+    </button>
+
+    <a id="article-external"
+       target="_blank"
+       rel="noopener noreferrer">
+      Open in new tab ↗
+    </a>
+  </div>
+
+  <iframe
+    id="article-frame"
+    title="Research article">
+  </iframe>
+
+</dialog>
 
 <body>
 
@@ -45,7 +67,7 @@
       <div class="sidebar-info">
 
         <figure class="avatar-box">
-          <img src="./assets/images/profile.jpg" alt="M.H" width="80">
+          <img src="./assets/images/myprofile.jpg" alt="M.H" width="80">
         </figure>
 
         <div class="info-content">
@@ -841,6 +863,14 @@
               <button data-filter-btn>Consulting</button>
             </li>
 
+            <li class="filter-search">
+              <input
+                type="search"
+                class="project-search"
+                placeholder="Search titles..."
+                aria-label="Search titles">
+            </li>
+
           </ul>
 
           <div class="filter-select-box">
@@ -898,7 +928,7 @@
             </li>
 
             <li class="project-item  active" data-filter-item data-category="Footwear">
-              <a href="https://hiiiua.github.io/prelim/prelim.html">
+              <a href="https://hiiiua.github.io/prelim/prelim.html" data-article>
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
@@ -1080,6 +1110,14 @@
           <li class="filter-item">
             <button data-filter-btn>STAT325/825</button>
           </li>
+
+          <li class="filter-search">
+          <input
+            type="search"
+            class="project-search"
+            placeholder="Search titles..."
+            aria-label="Search titles">
+        </li>
 
         </ul>
 
