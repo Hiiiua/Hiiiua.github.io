@@ -2037,3 +2037,11 @@ body.article-open {
 .project-item.search-hidden {
   display: none !important;
 }
+
+
+
+
+.quarto-title-meta > div:has(.date),
+.quarto-title-meta > div:has(.date-modified) {
+  display: none;
+}

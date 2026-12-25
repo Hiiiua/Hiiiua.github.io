@@ -1,8 +1,12 @@
 ---
-title: "Understanding GLMM"
-date: 2026-12-16
-description: "An introduction to generalized linear mixed models."
-categories: [Statistics, R, GLMM, Mixed Models]
-image: ../images/research/profile.jpg
+title: "Topics"
+date: 2026-12-23
+format:
+  html:
+    css: ../styles.css
+description: "Topics need more investigation."
+categories: [GLMM, Mixed Models]
+image: ../images/statistics.jpg
 ---
 
+* Linear model: random design and random effects (https://www.cs.columbia.edu/~djhsu/papers/randomdesign-arxiv.pdf)

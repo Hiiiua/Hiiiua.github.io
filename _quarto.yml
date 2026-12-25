@@ -4,11 +4,10 @@ project:
   render:
     - research/**/*.qmd
     - teaching/**/*.qmd
-    - teaching/*.qmd
     - blog/*.qmd
   post-render:
     - Rscript build_blog.R
-    - Rscript -e "setwd('photo'); source('build.R')"
+
 
 website:
   title: "Research"
